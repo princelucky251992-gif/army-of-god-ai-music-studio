@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09091b">
+<title>ARMY OF GOD AI MUSIC STUDIO</title>
+<style>
+:root{--bg:#09091b;--panel:#14142b;--gold:#f4c542;--purple:#762cff;--muted:#b9b8d0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top right,#29105b 0,#09091b 48%);color:#fff;font-family:Arial,sans-serif}
+header{padding:22px 18px 16px;border-bottom:1px solid #343052}
+.brand{color:var(--gold);font-weight:900;letter-spacing:.7px;font-size:19px}.sub{color:var(--muted);font-size:12px;margin-top:5px}
+main{max-width:760px;margin:auto;padding:18px}
+.hero{padding:22px 18px;border:1px solid #54408c;border-radius:18px;background:linear-gradient(135deg,#24104c,#11142d 65%,#34204d);margin-bottom:18px}
+h1{font-size:27px;line-height:1.1;margin:0 0 9px}.hero p{color:#ddd8f1;line-height:1.5;margin:0}
+.pill{display:inline-block;color:#171025;background:var(--gold);font-size:11px;font-weight:bold;padding:6px 10px;border-radius:20px;margin-bottom:12px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}
+nav a{background:#17172f;border:1px solid #343052;border-radius:12px;padding:12px 4px;text-align:center;color:#eee;text-decoration:none;font-size:11px}
+section{background:var(--panel);border:1px solid #343052;border-radius:16px;padding:17px;margin:14px 0}
+h2{font-size:18px;margin:0 0 14px}.hint{color:var(--muted);font-size:12px;line-height:1.5}
+label{display:block;font-size:13px;margin:13px 0 7px;color:#e9e5ff}
+textarea,select,input{width:100%;border:1px solid #49436b;border-radius:10px;background:#0d0d20;color:white;padding:12px;font:inherit;font-size:14px}
+textarea{min-height:105px;resize:vertical}
+button{border:0;border-radius:11px;padding:14px 16px;font-weight:800;font-size:14px;color:#170c2c;background:linear-gradient(90deg,#f4c542,#ffdf76);width:100%;margin-top:15px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.card{padding:14px;border-radius:12px;background:#1c1a3a;border:1px solid #38305f}.card b{display:block;margin-bottom:5px}.card span{font-size:12px;color:var(--muted)}
+footer{text-align:center;padding:22px;color:var(--muted);font-size:11px;line-height:1.6}
+.notice{border-left:3px solid var(--gold);padding:10px 12px;background:#201b34;color:#ddd8f1;font-size:12px;line-height:1.5;border-radius:6px}
+@media(min-width:650px){h1{font-size:36px}.cards{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="brand">♬ ARMY OF GOD</div><div class="sub">AI MUSIC STUDIO · CREATE · PRODUCE · DOWNLOAD</div></header>
+<main>
+<div class="hero"><span class="pill">YOUR PERSONAL MUSIC STUDIO</span><h1>Make music. Share your sound.</h1><p>Create original songs, develop lyrics and organise your music in one place.</p></div>
+<nav><a href="#create">🎵<br>Create</a><a href="#lyrics">✍️<br>Lyrics</a><a href="#library">🎧<br>My Music</a><a href="#account">👤<br>Account</a></nav>
+<section id="create"><h2>🎼 Create a new song</h2><p class="hint">Describe the song you want to make. The music-generation engine will be connected in a later development stage.</p>
+<label for="prompt">Describe your song</label><textarea id="prompt" placeholder="Example: A joyful Nigerian gospel praise song thanking God for His goodness..."></textarea>
+<label for="genre">Choose a music style</label><select id="genre"><option>Gospel praise</option><option>Afrobeat gospel</option><option>Fuji gospel</option><option>South African reggae</option><option>Highlife</option><option>Makossa</option><option>Amapiano</option><option>Custom style</option></select>
+<label for="voice">Choose a voice</label><select id="voice"><option>Male Nigerian voice</option><option>Female voice</option><option>Male and female choir</option><option>Instrumental only</option></select>
+<button onclick="alert('This is the first interface prototype. We will connect the AI music engine after setting up the project backend.')">Prepare song request</button>
+</section>
+<section id="lyrics"><h2>✍️ Lyrics Studio</h2><p class="hint">Draft and keep your song lyrics here. AI lyric generation will be added in a later stage.</p><textarea placeholder="Write your song lyrics here..."></textarea></section>
+<section id="library"><h2>🎧 My Music Library</h2><div class="notice">Your generated songs will appear here after we connect the music engine and audio storage.</div></section>
+<section id="account"><h2>👤 Studio account</h2><div class="cards"><div class="card"><b>Administrator</b><span>Private owner access to be configured securely.</span></div><div class="card"><b>Generation credits</b><span>Admin credit exemption planned; server usage still has a cost.</span></div></div></section>
+<footer>ARMY OF GOD AI MUSIC STUDIO<br>“Raising the sold-out disciples and winning souls for Christ.”<br><br>Prototype only — no songs are generated or stored yet.</footer>
+</main>
+</body></html>
